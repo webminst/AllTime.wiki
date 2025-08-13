@@ -40,3 +40,52 @@ Observações
 * Controllers implementam validações, retornos de erro e lógica de negócio.
 
 Se desejar, posso gerar um checklist de requisitos/casos de uso para comparar com os protótipos/documentação, ou revisar algum fluxo específico. Deseja uma análise de cobertura detalhada por requisito?
+
+A seguir, apresento o checklist e a análise de cobertura:
+
+Checklist de Requisitos e Casos de Uso
+1. Autenticação e Usuário
+*  Cadastro de usuário
+*  Login de usuário
+*  Obter perfil do usuário autenticado
+*  Atualizar perfil do usuário autenticado
+*  Listar todos os usuários (admin)
+*  Obter usuário por ID (admin)
+*  Atualizar usuário por ID (admin)
+*  Deletar usuário por ID (admin)
+2. Produtos
+*  Listar todos os produtos (com paginação e busca)
+*  Listar produtos em destaque/top
+*  Obter produto por ID
+*  Criar produto (admin)
+*  Atualizar produto (admin)
+*  Deletar produto (admin)
+*  Avaliar produto (usuário autenticado)
+3. Pedidos
+*  Criar pedido (usuário autenticado)
+*  Obter pedido por ID (usuário autenticado)
+*  Listar pedidos do usuário autenticado
+*  Listar todos os pedidos (admin)
+*  Atualizar pedido para pago (usuário autenticado)
+*  Atualizar pedido para entregue (admin)
+4. Segurança e Middleware
+*  Middleware de autenticação (protect)
+*  Middleware de autorização (admin)
+*  Validação de campos (express-validator)
+5. Outros
+*  Controle de estoque ao criar pedido
+*  Mensagens de erro detalhadas
+*  Retorno de token JWT nas operações de autenticação
+
+Pontos de Atenção / Possíveis Gaps
+*  Upload de imagens de produtos (não identificado nas rotas/controllers)
+*  Recuperação de senha/esqueci minha senha (não identificado)
+*  Endereço de entrega múltiplo ou gerenciamento de endereços (não identificado)
+*  Filtros avançados de produtos (por categoria, preço, etc.) — só busca por palavra-chave
+*  Integração com métodos de pagamento externos (ex: PayPal, Stripe) — só campos genéricos
+*  Logs de auditoria/administração (não identificado)
+*  Notificações (email, push) — não identificado
+
+Se algum desses pontos for requisito do seu projeto e não estiver implementado, posso ajudar a planejar ou implementar. Deseja detalhar algum desses pontos ou avançar para implementar alguma funcionalidade faltante?
+
+
