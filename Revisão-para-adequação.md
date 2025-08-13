@@ -27,9 +27,9 @@ Testes de navegação, filtros, busca, detalhes do produto, carrinho, checkout, 
 Adequação: Verificar se há testes automatizados cobrindo esses cenários (em [jest.config.js](vscode-file://vscode-app/c:/Users/webmi/AppData/Local/Programs/Microsoft%20VS%20Code/resources/app/out/vs/code/electron-browser/workbench/workbench.html), client/src/__tests__ ou similar) e se o sistema foi testado manualmente conforme o plano.
 
 # Próximos Passos Sugeridos
-Revisar os componentes React para garantir que todos os elementos dos protótipos estão presentes e com o layout correto.
-Checar as rotas e controllers do backend para garantir cobertura de todos os requisitos e casos de uso.
-Validar os modelos do banco para garantir aderência ao DER.
-Revisar e/ou criar testes para cobrir todos os cenários do plano de testes.
-Ajustar responsividade, identidade visual e usabilidade conforme descrito nos protótipos.
+> * Revisar os componentes React para garantir que todos os elementos dos protótipos estão presentes e com o layout correto.
+> * Checar as rotas e controllers do backend para garantir cobertura de todos os requisitos e casos de uso.
+> * Validar os modelos do banco para garantir aderência ao DER.
+> * Revisar e/ou criar testes para cobrir todos os cenários do plano de testes.
+> * Ajustar responsividade, identidade visual e usabilidade conforme descrito nos protótipos.
 Se quiser, posso detalhar cada ponto, sugerir melhorias específicas ou revisar arquivos do projeto para apontar exatamente o que falta ou precisa ser ajustado. Deseja começar por algum ponto específico?
